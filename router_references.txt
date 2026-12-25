@@ -1,0 +1,12 @@
+LINK: /img/favicon.ico
+SCRIPT: jquery/common_lib.js
+INPUT: type=button name= id=confirmCancel
+INPUT: type=button name= id=confirmOK
+INPUT: type=button name= id=confirmStop
+INPUT: type=button name= id=sercurityNoticeOK
+LINK: css/login.css
+INPUT: type=hidden name=_sessionTOKEN id=_sessionTOKEN
+INPUT: type=text name=Frm_Username id=Frm_Username
+INPUT: type=password name=Frm_Password id=Frm_Password
+INPUT: type=password name=FakePasPassword id=FakePasPassword
+INPUT: type=submit name= id=LoginId
